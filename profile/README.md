@@ -1,31 +1,52 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zeropartcad/zeropart-free/main/assets/banner.png" alt="ZeroPart — AI-Native Parametric CAD" width="100%" />
+  <img src="https://raw.githubusercontent.com/zeropartcad/zeropart-free/main/assets/banner.png" alt="ZeroPart — AI-Native Parametric B-Rep CAD" width="100%" />
 </p>
 
 <h2 align="center">ZeroPart — AI-Native Parametric B-Rep CAD</h2>
 
 <p align="center">
-  <strong>Built Offline-First for Real Engineering.</strong><br/>
-  <em>"The best part is no part."</em>
+  <em>Built Offline-First for Real Engineering. "The best part is no part."</em>
 </p>
 
 <p align="center">
-  <a href="https://github.com/zeropartcad/zeropart-free"><img src="https://img.shields.io/badge/ZeroPart_Free-Download_%26_Examples-0ea5e9?style=for-the-badge" alt="ZeroPart Free" /></a>
+  <a href="https://github.com/zeropartcad/zeropart-free"><img src="https://img.shields.io/badge/ZeroPart_Free-v4.0.9_GA-0ea5e9?style=for-the-badge" alt="ZeroPart Free" /></a>
   <a href="https://zeropart.dev"><img src="https://img.shields.io/badge/Website-zeropart.dev-111827?style=for-the-badge" alt="Website" /></a>
+  <a href="https://zeropart.dev/benchmarks"><img src="https://img.shields.io/badge/Benchmarks-AI_CAD_Verification-059669?style=for-the-badge" alt="Benchmarks" /></a>
+  <a href="https://zeropart.dev/tools"><img src="https://img.shields.io/badge/Tools-Calculators_%26_Generators-4f46e5?style=for-the-badge" alt="Tools" /></a>
   <a href="https://x.com/zeropartcad"><img src="https://img.shields.io/badge/X-@zeropartcad-000000?style=for-the-badge" alt="X" /></a>
 </p>
 
 ---
 
-### What We Build
+### What We Build — ZeroPart v4.0.9 GA
 
-**ZeroPart** pairs a native parametric B-Rep CAD kernel with a fail-closed Model Context Protocol (**MCP**) engine so AI coding agents (**Claude Code**, **Antigravity**, **Codex**, **Grok Build**, **Windsurf**, and **VS Code**) design real, manufacturable mechanical and mechatronics assemblies locally on your machine.
+**ZeroPart** pairs a native parametric B-Rep CAD kernel with a fail-closed Model Context Protocol (**MCP**) engine so AI coding agents design, inspect, and verify manufacturable mechanical and mechatronics assemblies directly on your local machine — with **`0%` AI token markup**.
 
-- **Exact Parametric B-Rep Geometry** — Real solids, constrained 2D sketches, multi-file assemblies, unified 3D MCAD + 2D PCB, and live kinematics.
-- **Fail-Closed Verification** — Refuses to approve parts that interfere, float, or skip visual & engineering inspection.
-- **Offline-First & Data Non-Hostage** — Your `.zeropart` / `.json` CAD files remain on your disk and stay permanently openable and editable for free.
+- **SMLib 1.0.2 Parametric B-Rep Kernel** — Exact analytic solids, constrained 2D sketches, multi-file assemblies, live kinematics, and STEP/STL/DXF manufacturing outputs.
+- **8-Agent Local MCP / CLI Terminal 2.0 / Native ACP** — First-class local integration for **Claude Code**, **Codex CLI**, **Antigravity CLI**, **OpenCode**, **Gemini CLI**, **Grok Build**, **Windsurf**, and **VS Code** using your existing agent accounts at **`0%` AI token markup**.
+- **Converged `tet10` Structural & Thermal FEA** — Quadratic tetrahedral finite element analysis built directly into the desktop workflow for stress, displacement, and thermal verification.
+- **Unified 4-Layer ECAD with Split 3D|2D Cross-Probe** — Co-design enclosures and 4-layer PCBs in one workspace with synchronized 3D mechanical and 2D schematic/board cross-probing.
+- **Exact `export.plate_dxf` Manufacturing Output** — Verified flat-pattern and plate DXF export backed by a `< 0.01 mm²` area cross-check against the source B-Rep solid.
+- **Offline-First & Permanent Data Non-Hostage Guarantee** — Runs locally with no cloud lock-in; your `.zeropart` and `.json` engineering files stay on your disk and remain permanently openable and editable for free.
 
-### Start Here
+---
 
-- **[`zeropartcad/zeropart-free`](https://github.com/zeropartcad/zeropart-free)** — Official **ZeroPart Free** desktop installers, live app demos, starter parametric CAD files, 20 copy-paste engineering prompts, and community issue/discussion tracker.
+### Official Repositories
+
+| Repository | Description |
+| :--- | :--- |
+| [`zeropartcad/zeropart-free`](https://github.com/zeropartcad/zeropart-free) | Official Windows x64 Free desktop installers, live captures, starter parametric CAD files, 20 copy-paste prompts & `server.json` |
+| [`zeropartcad/ai-cad-benchmark`](https://github.com/zeropartcad/ai-cad-benchmark) | Open-source (MIT) AI CAD Verification Benchmark: 10 graded engineering tasks, B-Rep vs mesh rubric & zero-dependency Python DXF/STL geometry verifier |
+| [`zeropartcad/scoop-bucket`](https://github.com/zeropartcad/scoop-bucket) | Official Windows Scoop bucket (`scoop bucket add zeropart https://github.com/zeropartcad/scoop-bucket`) |
+
+---
+
+### Engineering Resources & Machine-Readable Discovery
+
+- **Guides & Workflows:** [zeropart.dev/guides](https://zeropart.dev/guides)
+- **Engineering Calculators & Tools:** [zeropart.dev/tools](https://zeropart.dev/tools)
+- **CAD Comparisons:** [zeropart.dev/vs](https://zeropart.dev/vs)
+- **AI CAD Benchmarks:** [zeropart.dev/benchmarks](https://zeropart.dev/benchmarks)
+- **MCP Server Manifest (`server.json`):** [zeropart.dev/server.json](https://zeropart.dev/server.json)
+- **LLM Discovery Index (`llms.txt`):** [zeropart.dev/llms.txt](https://zeropart.dev/llms.txt)
 - **Contact:** `hello@zeropart.dev` · `support@zeropart.dev` · `legal@zeropart.dev`
