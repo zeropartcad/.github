@@ -31,13 +31,20 @@
 
 ---
 
-### Official Repositories
+### Official Repositories (10 Public Packages & Tools)
 
-| Repository | Description |
-| :--- | :--- |
-| [`zeropartcad/zeropart-free`](https://github.com/zeropartcad/zeropart-free) | Official Windows x64 Free desktop installers, live captures, starter parametric CAD files, 20 copy-paste prompts & `server.json` |
-| [`zeropartcad/ai-cad-benchmark`](https://github.com/zeropartcad/ai-cad-benchmark) | Open-source (MIT) AI CAD Verification Benchmark: 10 graded engineering tasks, B-Rep vs mesh rubric & zero-dependency Python DXF/STL geometry verifier |
-| [`zeropartcad/scoop-bucket`](https://github.com/zeropartcad/scoop-bucket) | Official Windows Scoop bucket (`scoop bucket add zeropart https://github.com/zeropartcad/scoop-bucket`) |
+| Repository | License | Description |
+| :--- | :---: | :--- |
+| [`zeropartcad/zeropart-free`](https://github.com/zeropartcad/zeropart-free) | Free EULA | Official Windows x64 Free desktop installers, live captures, starter parametric CAD files, 20 copy-paste prompts & `server.json` |
+| [`zeropartcad/ai-cad-benchmark`](https://github.com/zeropartcad/ai-cad-benchmark) | MIT | AI CAD Verification Benchmark: 10 graded L1–L7 tasks, B-Rep vs mesh rubric & zero-dependency Python DXF/STL geometry verifier |
+| [`zeropartcad/cad-agent-skills`](https://github.com/zeropartcad/cad-agent-skills) | MIT | 6 engineering CAD `SKILL.md` modules (CNC DFM, flat-plate DXF, ISO fasteners, sheet metal, 3D printing, MCP loop) + `AGENTS.md` + Cursor rules |
+| [`zeropartcad/cad-web-tools`](https://github.com/zeropartcad/cad-web-tools) | MIT | Zero-dependency, zero-copyleft ES2020 JS browser CAD toolkit (DXF viewer/area checker, STL volume/watertightness, ISO threads, CNC DFM) powering [zeropart.dev/tools](https://zeropart.dev/tools) |
+| [`zeropartcad/cad-preflight`](https://github.com/zeropartcad/cad-preflight) | MIT | GitHub Action (`uses: zeropartcad/cad-preflight@v1`) & Python CLI verifying DXF closed loops/holes/area and STL watertightness on every PR |
+| [`zeropartcad/zeropart-mcp-launcher`](https://github.com/zeropartcad/zeropart-mcp-launcher) | MIT | Lightweight `@zeropart/mcp` Node.js stdio launcher & MCP Registry `server.json` bridge for local `xl-mcp` |
+| [`zeropartcad/cad-pr-viewer`](https://github.com/zeropartcad/cad-pr-viewer) | MIT | 100% local, zero-upload Chrome/Edge Manifest V3 extension previewing `.dxf`, `.stl`, and `.zeropart` CAD files inside GitHub PRs |
+| [`zeropartcad/iso-fasteners-db`](https://github.com/zeropartcad/iso-fasteners-db) | MIT | Machine-readable mechanical standards JSON database + Python/JS helpers (ISO 261/273/4762 threads, bearings, NEMA motors, FPV stacks, extrusions) |
+| [`zeropartcad/vscode-zeropart`](https://github.com/zeropartcad/vscode-zeropart) | MIT | VS Code, Cursor & Windsurf extension providing JSON Schema validation for `.zeropart`/`.zp.json`, CAD snippets & non-destructive `.mcp.json` setup |
+| [`zeropartcad/scoop-bucket`](https://github.com/zeropartcad/scoop-bucket) | MIT | Official Windows Scoop bucket (`scoop bucket add zeropart https://github.com/zeropartcad/scoop-bucket`) |
 
 ---
 
