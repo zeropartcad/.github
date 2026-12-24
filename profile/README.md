@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/zeropartcad/zeropart-free/main/assets/banner.png" alt="ZeroPart — AI-Native Parametric B-Rep CAD" width="100%" />
 </p>
 
-<h2 align="center">ZeroPart — AI-Native Parametric B-Rep CAD</h2>
+<h2 align="center">ZeroPart — Building ZeroPart, an AI-native parametric CAD. Our ambition: send what AI invents to space. CAD</h2>
 
 <p align="center">
   <em>Built Offline-First for Real Engineering. "The best part is no part."</em>
